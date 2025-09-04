@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>KatusT — Link Bio</title>
+  <meta name="description" content="Một liên kết dẫn mọi người đến kênh YouTube của KatusT." />
+  <meta property="og:title" content="KatusT — Link Bio" />
+  <meta property="og:description" content="Nhấn để mở kênh YouTube của mình." />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#0ea5e9">
+  <style>
+    :root{
+      --bg1:#0b1220;
+      --bg2:#0a1b2e;
+      --card:#0f172a;
+      --text:#e6f3ff;
+      --muted:#9fbad1;
+      --primary:#38bdf8;
+      --primary-2:#22d3ee;
+      --ring: rgba(56,189,248,.45);
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+      color:var(--text);
+      background:
+        radial-gradient(1200px 600px at 10% -10%, rgba(34,211,238,.25), transparent 60%),
+        radial-gradient(900px 500px at 90% 20%, rgba(56,189,248,.20), transparent 60%),
+        linear-gradient(180deg, var(--bg1), var(--bg2));
+      display:flex; align-items:center; justify-content:center; padding:24px;
+    }
+    .card{
+      width:min(560px, 100%);
+      background: color-mix(in lab, var(--card) 92%, black 8%);
+      border: 1px solid rgba(148,163,184,.18);
+      border-radius:20px;
+      padding:24px;
+      box-shadow:
+        0 10px 30px rgba(2,8,23,.6),
+        inset 0 0 0 1px rgba(255,255,255,.02);
+      backdrop-filter: blur(8px);
+    }
+    .top{
+      display:flex; gap:16px; align-items:center; margin-bottom:12px;
+    }
+    .avatar{
+      inline-size:64px; block-size:64px; border-radius:16px; 
+      display:grid; place-items:center;
+      background:linear-gradient(135deg, var(--primary), var(--primary-2));
+      box-shadow: 0 10px 30px var(--ring);
+      font-size:32px;
+    }
+    h1{font-size:1.4rem; line-height:1.2; margin:0}
+    p.desc{margin:.25rem 0 0 0; color:var(--muted); font-size:.98rem}
+    .links{display:grid; gap:12px; margin-top:18px}
+    a.btn{
+      -webkit-tap-highlight-color: transparent;
+      text-decoration:none; color:var(--text);
+      display:flex; align-items:center; justify-content:center; gap:10px;
+      padding:14px 16px; border-radius:14px;
+      background:
+        linear-gradient(180deg, rgba(255,255,255,.06), rgba(255,255,255,.02)),
+        linear-gradient(135deg, rgba(56,189,248,.18), rgba(34,211,238,.10));
+      border:1px solid rgba(148,163,184,.18);
+      box-shadow: 0 8px 20px rgba(2,8,23,.45), inset 0 0 0 1px rgba(255,255,255,.02);
+      font-weight:600;
+      transition: transform .12s ease, box-shadow .12s ease, background .12s ease;
+    }
+    a.btn:hover{ transform: translateY(-1px); box-shadow: 0 12px 28px rgba(2,8,23,.55), inset 0 0 0 1px rgba(255,255,255,.06); }
+    a.btn:active{ transform: translateY(0); }
+    .yt{ background:
+        linear-gradient(180deg, rgba(255,255,255,.06), rgba(255,255,255,.02)),
+        linear-gradient(135deg, rgba(248,113,113,.16), rgba(234,88,12,.10));
+    }
+    .subtle{ font-size:.9rem; color:var(--muted); margin-top:16px; text-align:center }
+    .footer{
+      margin-top:18px; display:flex; justify-content:center; gap:10px; flex-wrap:wrap;
+      color:var(--muted); font-size:.86rem;
+    }
+    .footer a{ color:var(--muted); text-decoration:underline dotted }
+    @media (prefers-color-scheme: light){
+      :root{ --bg1:#eaf4ff; --bg2:#f8fbff; --card:#ffffff; --text:#0b1220; --muted:#475569; }
+      body{ background:
+        radial-gradient(1200px 600px at 10% -10%, rgba(34,211,238,.25), transparent 60%),
+        radial-gradient(900px 500px at 90% 20%, rgba(56,189,248,.20), transparent 60%),
+        linear-gradient(180deg, var(--bg1), var(--bg2));}
+      .card{ border-color: rgba(15,23,42,.12); }
+      a.btn{ border-color: rgba(15,23,42,.12); }
+    }
+  </style>
+</head>
+<body>
+  <main class="card" role="main" aria-label="Liên kết của KatusT">
+    <div class="top">
+      <div class="avatar" aria-hidden="true">🎯</div>
+      <div>
+        <h1>KatusT</h1>
+        <p class="desc">Trang liên kết — nhấn để đến kênh YouTube.</p>
+      </div>
+    </div>
+
+    <div class="links">
+      <a class="btn yt" href="https://youtube.com/@katust-short?si=3xdfVnhJP6IZ-eN3" target="_blank" rel="noopener" aria-label="Mở kênh YouTube của KatusT">
+        ▶️ Xem YouTube (KatusT-Shorts)
+      </a>
+      <!-- Bạn có thể nhân bản nút dưới đây để thêm liên kết khác
+      <a class="btn" href="https://tiktok.com/@tenban" target="_blank" rel="noopener">TikTok</a>
+      -->
+    </div>
+
+    <p class="subtle">Mẹo: Ghim link này vào mục Website trong hồ sơ TikTok.</p>
+    <div class="footer">
+      <span>© <span id="y"></span> KatusT</span>
+      <span>•</span>
+      <a href="#" onclick="navigator.clipboard.writeText(location.href); this.textContent='Đã copy link'; return false;">Copy link</a>
+    </div>
+  </main>
+  <script>
+    // Cập nhật năm tự động
+    document.getElementById('y').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
